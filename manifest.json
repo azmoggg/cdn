@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "games": [
+        {
+            "id": "robrun",
+            "name": "ROB RUN",
+            "description": "External ESP + aimbot framework",
+            "version": "0.7.2.4073",
+            "status": "live",
+            "payload_url": "https://azmoggg.github.io/cdn/robrun.bin"
+        }
+    ]
+}
